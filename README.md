@@ -9,7 +9,7 @@ review; deploying to Cloudflare Pages still needs the open Cloudflare-account
 question answered.
 
 Updated 2026-11-08 evening: the 3 real logos are swapped in, and the
-address, WhatsApp number and contact@waocargo.com are on the site.
+address, WhatsApp number and contact@weightcargo.com are on the site.
 Favicon added the same evening (assets/favicon.png, referenced on all
 18 pages).
 
@@ -73,12 +73,12 @@ static server. No build step.
 2. **Meta Pixel ID** — placeholder comment in `index.html` head. Paste the
    Pixel ID from Meta Events Manager before Nov 24 so the campaign can use
    it from day 1.
-3. **Social links** — WhatsApp is live (`https://wa.me/14386388890`,
-   +1 (438) 638-8890, footer icon + Contact section). Facebook Page URL and
+3. **Social links** — WhatsApp is live (`https://wa.me/16073654847`,
+   +1 (607) 365-4847, footer icon + Contact section). Facebook Page URL and
    Instagram profile still link to `#` — fill those in when known.
 4. **Contact form** — ⏸️ HubSpot embed NOT used for now (user, 2026-11-09):
    one HubSpot form displays in a single language only (English), so the
-   site keeps the `mailto:contact@waocargo.com` form, which translates with
+   site keeps the `mailto:contact@weightcargo.com` form, which translates with
    the language switcher. The HubSpot code is kept on file (portal 343862772,
    form `aef52dba-8a84-4500-ada5-fa1b1f698194`, region na3) — to use HubSpot
    later, create one form per language (EN / FR / ES) and the site will show
@@ -144,7 +144,7 @@ If he meant to drop them, removing them is a one-line change — just say so.
 - **FR "Broker" → "Courtier"** everywhere in French: `script.js` FR strings, Terms FR block. English and Spanish keep "Broker".
 - **Contact page (new `pages/contact.html`)**: the mailto form is gone from home.html. The Contact page holds the two HubSpot forms the user sent — Carriers: https://5oq67o.share-na3.hsforms.com/2rvUtuoqERQCtpfobH2mBlA — Brokers/Courtiers: https://5oq67o.share-na3.hsforms.com/27TyAukfeQwmLwha0HGEfAg — as link buttons (the share links are HubSpot-hosted form pages; no embed code was supplied). All nav "Contact" links now point to the Contact page. Home keeps a short Contact section with a button to it.
 - **Footer**: brand column (logo, company name, social icons, address, email) is now **centered** (`align-items: center; text-align: center`).
-- **Privacy page replaced** with the user's supplied content (EN/FR/ES, 11 sections, dated 2026-11-10): PIPEDA + Quebec Law 25 confirmed, Privacy Officer Hernan Sanchez, compliance@waocargo.com. The DRAFT banner is kept (professional review still pending). The bracketed address in the supplied files was rendered as the clean full address (1876 rue Gareau, Longueuil, QC J4N 1E4, Canada).
+- **Privacy page replaced** with the user's supplied content (EN/FR/ES, 11 sections, dated 2026-11-10): PIPEDA + Quebec Law 25 confirmed, Privacy Officer Hernan Sanchez, compliance@weightcargo.com. The DRAFT banner is kept (professional review still pending). The bracketed address in the supplied files was rendered as the clean full address (1876 rue Gareau, Longueuil, QC J4N 1E4, Canada).
 - **Cookie consent banner added** (all 20 pages): the new Privacy text promises a banner; non-essential cookies stay off by default, choice stored in localStorage (`wao-cookies`). No tracking cookies exist yet (Pixel not installed).
 - **Freight-market reference**: the Instructions file's long freight-market section (haul types, segments, truck types, Canada/US territory division) is saved as reference only — NOT published as site content.
 - **Not received**: the user said Privacy *and* Terms files were attached, but only the 3 Privacy files arrived — the Terms page keeps the Amendment #1 draft text. Ask him to resend the Terms files if they exist.
