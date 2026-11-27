@@ -36,7 +36,7 @@ static server. No build step.
   / 7% hotshots-box trucks pricing), For Brokers section, Our Platform
   section (QuickManage AI + DAT One, Truckstop, 123Loadboard), Contact form,
   and the 4-column footer.
-- `styles.css` — SUSE font, primary `#0e0e34`, secondary `#fc410e`,
+- `styles.css` — SUSE font, primary `#45062b`, secondary `#fc410e`,
   backgrounds `#eeeeee` / `#272727`, footer `#eeeeee`. Buttons: 0px radius,
   15px right border in the opposite colour, hover swaps background and
   right-border colours — exactly as specified. Header logo 130px with the
