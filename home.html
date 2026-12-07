@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=SUSE:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=11">
+<link rel="stylesheet" href="styles.css?v=12">
 <link rel="icon" type="image/svg+xml" href="assets/wc-favicon.svg">
 </head>
 <body>
@@ -50,7 +50,7 @@
       <div class="hero-rotator" aria-live="polite"><span id="rotator-text" class="fade">We find your loads — you drive.</span></div>
       <p class="lead" data-i18n="hero_lead">WCargo is your dispatch partner. We find the freight, negotiate the rate, and handle the paperwork — so you can focus on the road. You are, and always will be, our most precious capital.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="https://5oq67o.share-na3.hsforms.com/2rvUtuoqERQCtpfobH2mBlA" target="_blank" rel="noopener" data-i18n="cta_carrier">Become a carrier — start here</a>
+        <a class="btn btn-primary" href="pages/carrier-form.html" data-i18n="cta_carrier">Become a carrier — start here</a>
         <a class="btn btn-secondary" href="pages/to-brokers.html" data-i18n="cta_broker">Are you a broker? Work with us</a>
       </div>
       <div class="hero-badges">
@@ -62,9 +62,25 @@
     </div>
   </section>
 
-  <!-- Banner7: truck + loads showcase, right after the hero -->
+  <!-- Load-cards ticker: right-to-left, right after the hero -->
+  <div class="load-ticker" aria-label="Sample loads">
+    <div class="load-ticker-track">
+      <img src="assets/load-card-1.svg" alt="Sample load card 1" width="250" height="185">
+      <img src="assets/load-card-2.svg" alt="Sample load card 2" width="250" height="185">
+      <img src="assets/load-card-3.svg" alt="Sample load card 3" width="250" height="185">
+      <img src="assets/load-card-4.svg" alt="Sample load card 4" width="250" height="185">
+      <img src="assets/load-card-5.svg" alt="Sample load card 5" width="250" height="185">
+      <img src="assets/load-card-1.svg" alt="" aria-hidden="true" width="250" height="185">
+      <img src="assets/load-card-2.svg" alt="" aria-hidden="true" width="250" height="185">
+      <img src="assets/load-card-3.svg" alt="" aria-hidden="true" width="250" height="185">
+      <img src="assets/load-card-4.svg" alt="" aria-hidden="true" width="250" height="185">
+      <img src="assets/load-card-5.svg" alt="" aria-hidden="true" width="250" height="185">
+    </div>
+  </div>
+
+  <!-- Banner-Home-3: truck + earnings showcase, right after the hero -->
   <div class="banner-strip">
-    <img class="home-banner" src="assets/banner7.jpg" alt="Semi truck on the highway with sample loads">
+    <img class="home-banner" src="assets/banner-home3.jpg" alt="Semi truck on the highway with 53,000 US dollars earnings display">
   </div>
 
   <!-- For carriers -->
@@ -89,7 +105,7 @@
           <p><span class="price">9%</span> <span data-i18n="pricing_semi">of gross per load — semis (dry van, reefer, flatbed)</span></p>
           <p><span class="price">7%</span> <span data-i18n="pricing_hotshot">of gross per load — hotshots &amp; box trucks</span></p>
           <p data-i18n="pricing_note">Aligned with your revenue: when you earn more, we earn more. Cancel anytime.</p>
-          <p style="margin-top:16px"><a class="btn btn-primary" href="https://5oq67o.share-na3.hsforms.com/2rvUtuoqERQCtpfobH2mBlA" target="_blank" rel="noopener" data-i18n="pricing_cta">Start now — open the driver form</a></p>
+          <p style="margin-top:16px"><a class="btn btn-primary" href="pages/carrier-form.html" data-i18n="pricing_cta">Start now — open the driver form</a></p>
         </div>
       </div>
       <p style="margin-top:24px" data-i18n="equip">Equipment we serve: hotshots (35–40 ft) · box trucks · dry vans · flatbeds · reefers</p>
@@ -196,7 +212,7 @@
     </div>
   </div>
 </footer>
-<script src="script.js?v=13"></script>
+<script src="script.js?v=14"></script>
 <div class="cookie-banner" id="cookie-banner" style="display:none">
   <p data-i18n="cookie_text">We use cookies to improve your visit. Non-essential cookies stay off unless you accept.</p>
   <div class="cookie-actions">
