@@ -62,7 +62,7 @@ img { max-width: 100%; height: auto; }
   font: inherit; font-size: .85rem; padding: 4px 8px; cursor: pointer;
 }
 .lang-switch button.active, .lang-switch button:hover { background: var(--secondary); border-color: var(--secondary); }
-main { padding-top: 110px; flex: 1; }
+main { padding-top: 90px; flex: 1; }
 
 /* ---- Buttons: 0px radius, 15px right border in opposite colour, hover swaps ---- */
 .btn {
@@ -224,7 +224,7 @@ main.splash { min-height: 100vh; display: flex; flex-direction: column; align-it
 .form-page h1 { font-size: 2.2rem; line-height: 1.2; color: var(--primary); margin-bottom: 12px; max-width: 860px; }
 .form-page .hs-form-frame { max-width: 720px; margin: 24px 0; }
 /* Load-cards ticker: white strip, right-to-left, stock-ticker speed */
-.load-ticker { background: #fff; overflow: hidden; padding: 18px 0; }
+.load-ticker { background: #272727; overflow: hidden; padding: 18px 0; }
 .load-ticker-track { display: flex; width: max-content; animation: ticker-scroll 30s linear infinite; }
 .load-ticker:hover .load-ticker-track { animation-play-state: paused; }
 .load-ticker-track img { width: 250px; max-width: 250px; height: auto; display: block; flex: 0 0 auto; margin-right: 24px; }
